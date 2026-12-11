@@ -106,7 +106,7 @@ To set up the project locally, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/swanframe/crm.git
+   git clone https://github.com/arahmanwahid/crm.git
    cd crm
    ```
 
